@@ -1,0 +1,9 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "4.0.2",
+  "buildTag": "latest",
+  "env": {},
+  "dockerfile": null,
+  "baseDockerImage": "apify/actor-node-playwright-chrome:20",
+  "nodeVersion": "20"
+}
